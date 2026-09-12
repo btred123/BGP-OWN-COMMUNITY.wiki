@@ -18,10 +18,10 @@ A BGP community is a tag manually attached to a route (prefix) that allows us to
 How we apply the Manual tagging on the prefix
 So, There are two steps to apply the tagging
 
-1st step - Identification
+**1st step - Identification**
      We need to specify the prefix , Using Prefix-list   On which prefix We need to apply the community tag
 
-2nd Step - Tagging(Set Community)
+**2nd Step - Tagging(Set Community)**
         Once Identify the prefix , then add community value , This Community value is 32-bit Number
 
 It generally looks , AS Number:Custom-value
