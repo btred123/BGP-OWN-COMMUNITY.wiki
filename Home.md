@@ -13,7 +13,7 @@ Two Types of Community
 
 
 OWN COMMUNITY
-A BGP community is a tag manually attached to a route (prefix) that allows us to identify or categorize it. Other routers or policies can then match on this tag to apply traffic engineering actions — such as adjusting weight, local-preference, or MED, prep-ending the AS-path, or filtering/blocking the route — without needing to know the actual prefix itself.
+A BGP community is a tag manually attached to a route (prefix) that allows us to identify or categorize it. Other routers or policies can then match on this tag to apply** traffic engineering** actions — **such as adjusting weight, local-preference, or MED, prep-ending the AS-path, or filtering/blocking the route** — without needing to know the actual prefix itself.
 
 How we apply the Manual tagging on the prefix
 So, There are two steps to apply the tagging
