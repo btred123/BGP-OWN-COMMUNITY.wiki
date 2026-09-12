@@ -10,3 +10,4 @@ Two Types of Community
 4.Local-AS - Use for BGP Confederation( Do not advertise the prefix from outside SUB-AS.
 - OWN
 - In this , We perform tagging manually
+
